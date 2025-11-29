@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        CONFIGURATION FILE
+        Change the URL below to point to your website
+        This is the only file you need to modify to change the website
+    -->
+    <string name="website_url">https://adisclasses.in/</string>
+
+    <!-- App Name - This will appear as the app title -->
+    <string name="app_name">Adis Classes</string>
+
+    <!-- Allow or block external URLs from opening in the WebView -->
+    <bool name="allow_external_links">true</bool>
+
+    <!-- Enable or disable file downloads -->
+    <bool name="enable_downloads">true</bool>
+</resources>

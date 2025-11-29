@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include app preferences for backup -->
+    <include domain="sharedpref" path="."/>
+
+    <!-- Exclude sensitive device-specific data -->
+    <exclude domain="sharedpref" path="device.xml"/>
+
+    <!-- Exclude WebView data for privacy (cookies, localStorage, etc.) -->
+    <exclude domain="database" path="webview"/>
+    <exclude domain="database" path="webviewCache.db"/>
+
+    <!-- Exclude cache files -->
+    <exclude domain="file" path="cache"/>
+</full-backup-content>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+    Default configuration: Only HTTPS connections allowed
+    For production, cleartext traffic is blocked by default
+    -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!--
+    DEVELOPMENT ONLY: Allow cleartext for localhost testing
+    Remove this section before publishing to Play Store
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">10.0.2.2</domain>
+    </domain-config>
+
+    <!--
+    IMPORTANT: If your website uses HTTP (not HTTPS), you MUST add it here:
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">your-domain.com</domain>
+    </domain-config>
+
+    WARNING: HTTP is insecure. Google Play strongly discourages HTTP.
+    We recommend using HTTPS for your website.
+    -->
+</network-security-config>
